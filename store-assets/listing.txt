@@ -1,0 +1,19 @@
+APP NAME: Aman AR War
+SHORT DESCRIPTION (80 chars): Fight drone waves in your own room with AR shooting. Race friends online.
+FULL DESCRIPTION:
+Turn your room into a battle arena. Point your phone, spot the drones and take them down.
+- AR camera shooting: drones fly around you, turn to aim
+- Wave survival with fast scouts, heavy tanks and boss drones
+- Armory: unlock guns, upgrade damage and equip skins
+- Live rooms: race up to 4 friends in Free for All or Teams
+- Daily and weekly missions, daily rewards, supply crates and the Neon Pass
+- Standings on your phone and online
+- 15 languages including English and Hindi
+Play in an open, safe space. Never play while driving or cycling. Flashing lights may cause seizures.
+By AMANKARANYTFF
+CATEGORY: Games > Action
+CONTENT RATING: answer the questionnaire honestly (cartoon-style shooting at drones, no blood, no real money)
+DATA SAFETY (Play Console):
+- Collected: User IDs (anonymous Firebase ID), Other user-generated content (callsign), App activity (scores). Approximate location (country/region) is used only for Region standings. Camera is used but not collected.
+- Shared with third parties: none. Not sold. Encrypted in transit: yes. Users can request deletion: yes (email).
+- No ads. No purchases.

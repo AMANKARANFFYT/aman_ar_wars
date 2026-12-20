@@ -1,0 +1,6 @@
+{"rules":{
+ "lb":{".indexOn":["w"],".read":"auth != null","$u":{".write":"auth != null && auth.uid === $u"}},
+ "lbt":{".indexOn":["s"],".read":"auth != null","$u":{".write":"auth != null && auth.uid === $u"}},
+ "stats":{".read":"auth != null","$u":{".write":"auth != null && auth.uid === $u"}},
+ "rooms":{".read":"auth != null","$c":{".write":"auth != null && (!data.exists() || data.child('host').val() === auth.uid)","sab":{".write":"auth != null"},"players":{"$u":{".write":"auth != null && auth.uid === $u"}}}}
+}}
